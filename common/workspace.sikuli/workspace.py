@@ -24,7 +24,7 @@ class Workspace(object):
 			return True
      
 	def configure(self, user = None, passwd = None):
-		self.user = user or "clint.modien@somecompany.com"
+		self.user = user or "clintmod@somecompany.com"
 		self.passwd = passwd or "asdf"
 		region = find(user_id_label).right(10).right(30)
 		doubleClick(region)
